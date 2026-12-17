@@ -1,0 +1,42 @@
+{
+ "data/diagnosis/topics.json": {
+  "parts": [
+   "data/diagnosis/topics.json.part001",
+   "data/diagnosis/topics.json.part002",
+   "data/diagnosis/topics.json.part003",
+   "data/diagnosis/topics.json.part004"
+  ],
+  "chars": 2967996,
+  "chunks": 4
+ },
+ "data/kg_index.json": {
+  "parts": [
+   "data/kg_index.json.part001",
+   "data/kg_index.json.part002",
+   "data/kg_index.json.part003",
+   "data/kg_index.json.part004"
+  ],
+  "chars": 3169289,
+  "chunks": 4
+ },
+ "data/diagnosis/questions.json": {
+  "parts": [
+   "data/diagnosis/questions.json.part001",
+   "data/diagnosis/questions.json.part002",
+   "data/diagnosis/questions.json.part003",
+   "data/diagnosis/questions.json.part004",
+   "data/diagnosis/questions.json.part005",
+   "data/diagnosis/questions.json.part006",
+   "data/diagnosis/questions.json.part007",
+   "data/diagnosis/questions.json.part008",
+   "data/diagnosis/questions.json.part009",
+   "data/diagnosis/questions.json.part010",
+   "data/diagnosis/questions.json.part011",
+   "data/diagnosis/questions.json.part012",
+   "data/diagnosis/questions.json.part013",
+   "data/diagnosis/questions.json.part014"
+  ],
+  "chars": 12348270,
+  "chunks": 14
+ }
+}
